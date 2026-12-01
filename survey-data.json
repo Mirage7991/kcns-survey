@@ -1,0 +1,750 @@
+{
+  "questions": [
+    {
+      "id": "Q01",
+      "section": "A",
+      "type": "text",
+      "required": false,
+      "conditional": null,
+      "en": "Your name",
+      "ta": "உங்கள் பெயர்",
+      "ml": "നിങ്ങളുടെ പേര്",
+      "options": {
+        "en": [],
+        "ta": [],
+        "ml": []
+      }
+    },
+    {
+      "id": "Q02",
+      "section": "A",
+      "type": "select",
+      "required": true,
+      "conditional": null,
+      "en": "Age group",
+      "ta": "வயது",
+      "ml": "പ്രായം",
+      "options": {
+        "en": [
+          "18–25",
+          "26–40",
+          "41–60",
+          "Above 60"
+        ],
+        "ta": [
+          "18–25",
+          "26–40",
+          "41–60",
+          "60-க்கு மேல்"
+        ],
+        "ml": [
+          "18–25",
+          "26–40",
+          "41–60",
+          "60-ന് മുകളിൽ"
+        ]
+      }
+    },
+    {
+      "id": "Q03",
+      "section": "A",
+      "type": "radio",
+      "required": false,
+      "conditional": null,
+      "en": "Gender",
+      "ta": "பாலினம்",
+      "ml": "ലിംഗം",
+      "options": {
+        "en": [
+          "Male",
+          "Female",
+          "Other",
+          "Prefer not to say"
+        ],
+        "ta": [
+          "ஆண்",
+          "பெண்",
+          "மற்றவை",
+          "சொல்ல விரும்பவில்லை"
+        ],
+        "ml": [
+          "പുരുഷൻ",
+          "സ്ത്രീ",
+          "മറ്റുള്ളവ",
+          "പറയാൻ താൽപ്പര്യമില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q04",
+      "section": "A",
+      "type": "radio",
+      "required": false,
+      "conditional": null,
+      "en": "Your community",
+      "ta": "உங்கள் சமுதாயம்",
+      "ml": "നിങ്ങളുടെ സമുദായം",
+      "options": {
+        "en": [
+          "Nair",
+          "Other Hindu community",
+          "Christian",
+          "Muslim",
+          "Other",
+          "Prefer not to say"
+        ],
+        "ta": [
+          "நாயர்",
+          "பிற இந்து சமுதாயம்",
+          "கிறிஸ்தவர்",
+          "இஸ்லாமியர்",
+          "மற்றவை",
+          "சொல்ல விரும்பவில்லை"
+        ],
+        "ml": [
+          "നായർ",
+          "മറ്റ് ഹിന്ദു സമുദായം",
+          "ക്രിസ്ത്യൻ",
+          "മുസ്ലീം",
+          "മറ്റുള്ളവ",
+          "പറയാൻ താൽപ്പര്യമില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q05",
+      "section": "A",
+      "type": "select",
+      "required": true,
+      "conditional": null,
+      "en": "Where do you live?",
+      "ta": "நீங்கள் எங்கு வசிக்கிறீர்கள்?",
+      "ml": "നിങ്ങൾ എവിടെയാണ് താമസിക്കുന്നത്?",
+      "options": {
+        "en": [
+          "Kanyakumari district",
+          "Other district in Tamil Nadu",
+          "Kerala",
+          "Other state or country"
+        ],
+        "ta": [
+          "கன்னியாகுமரி மாவட்டம்",
+          "தமிழ்நாட்டின் பிற மாவட்டம்",
+          "கேரளா",
+          "பிற மாநிலம் அல்லது நாடு"
+        ],
+        "ml": [
+          "കന്യാകുമാരി ജില്ല",
+          "തമിഴ്നാട്ടിലെ മറ്റ് ജില്ല",
+          "കേരളം",
+          "മറ്റ് സംസ്ഥാനം അല്ലെങ്കിൽ രാജ്യം"
+        ]
+      }
+    },
+    {
+      "id": "Q06",
+      "section": "A",
+      "type": "radio",
+      "required": true,
+      "conditional": null,
+      "en": "Are you currently residing outside Kanyakumari district?",
+      "ta": "நீங்கள் தற்போது கன்னியாகுமரி மாவட்டத்திற்கு வெளியே வசிக்கிறீர்களா?",
+      "ml": "നിങ്ങൾ ഇപ്പോൾ കന്യാകുമാരി ജില്ലയ്ക്ക് പുറത്താണോ താമസിക്കുന്നത്?",
+      "options": {
+        "en": [
+          "Yes",
+          "No"
+        ],
+        "ta": [
+          "ஆம்",
+          "இல்லை"
+        ],
+        "ml": [
+          "അതെ",
+          "അല്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q07",
+      "section": "A",
+      "type": "text",
+      "required": false,
+      "conditional": {
+        "question": "Q06",
+        "equals": {
+          "en": "Yes",
+          "ta": "ஆம்",
+          "ml": "അതെ"
+        }
+      },
+      "en": "If yes, which district? Also give the state or country if outside Tamil Nadu.",
+      "ta": "ஆம் எனில், எந்த மாவட்டம்? தமிழ்நாட்டிற்கு வெளியே எனில் மாநிலம் அல்லது நாட்டையும் குறிப்பிடவும்.",
+      "ml": "അതെ എങ്കിൽ, ഏത് ജില്ല? തമിഴ്നാടിന് പുറത്താണെങ്കിൽ സംസ്ഥാനമോ രാജ്യമോ കൂടി എഴുതുക.",
+      "options": {
+        "en": [],
+        "ta": [],
+        "ml": []
+      }
+    },
+    {
+      "id": "Q08",
+      "section": "A",
+      "type": "select",
+      "required": false,
+      "conditional": null,
+      "en": "Taluk",
+      "ta": "வட்டம் (தாலுகா)",
+      "ml": "താലൂക്ക്",
+      "options": {
+        "en": [
+          "Agastheeswaram",
+          "Thovalai",
+          "Kalkulam",
+          "Vilavancode",
+          "Thiruvattar",
+          "Killiyoor",
+          "Not in Kanyakumari district"
+        ],
+        "ta": [
+          "அகஸ்தீஸ்வரம்",
+          "தோவாளை",
+          "கல்குளம்",
+          "விளவங்கோடு",
+          "திருவட்டாறு",
+          "கிள்ளியூர்",
+          "கன்னியாகுமரி மாவட்டத்தில் இல்லை"
+        ],
+        "ml": [
+          "അഗസ്തീശ്വരം",
+          "തോവാള",
+          "കൽക്കുളം",
+          "വിളവങ്കോട്",
+          "തിരുവട്ടാർ",
+          "കിള്ളിയൂർ",
+          "കന്യാകുമാരി ജില്ലയിലല്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q09",
+      "section": "A",
+      "type": "text",
+      "required": false,
+      "conditional": null,
+      "en": "Nearest post office or PIN code. Please do not enter your house address.",
+      "ta": "அருகிலுள்ள அஞ்சல் அலுவலகம் அல்லது PIN எண். வீட்டு முகவரியை உள்ளிட வேண்டாம்.",
+      "ml": "അടുത്തുള്ള പോസ്റ്റ് ഓഫീസ് അല്ലെങ്കിൽ പിൻ കോഡ്. വീട്ടുവിലാസം നൽകരുത്.",
+      "options": {
+        "en": [],
+        "ta": [],
+        "ml": []
+      }
+    },
+    {
+      "id": "Q10",
+      "section": "A",
+      "type": "text",
+      "required": false,
+      "conditional": null,
+      "en": "Area, village or town",
+      "ta": "பகுதி, கிராமம் அல்லது நகரம்",
+      "ml": "പ്രദേശം, ഗ്രാമം അല്ലെങ്കിൽ പട്ടണം",
+      "options": {
+        "en": [],
+        "ta": [],
+        "ml": []
+      }
+    },
+    {
+      "id": "Q11",
+      "section": "A",
+      "type": "radio",
+      "required": true,
+      "conditional": null,
+      "en": "How long has your family lived in Tamil Nadu?",
+      "ta": "உங்கள் குடும்பம் தமிழ்நாட்டில் எவ்வளவு காலமாக வசிக்கிறது?",
+      "ml": "നിങ്ങളുടെ കുടുംബം എത്ര കാലമായി തമിഴ്നാട്ടിൽ താമസിക്കുന്നു?",
+      "options": {
+        "en": [
+          "Our family has lived here since before or at the 1956 separation",
+          "Moved from Kerala after 1956 (myself or my family)",
+          "Other or not sure"
+        ],
+        "ta": [
+          "1956 பிரிவினைக்கு முன்பிருந்தே அல்லது அப்போதிருந்தே எங்கள் குடும்பம் இங்கு வசிக்கிறது",
+          "1956-க்குப் பின் கேரளாவிலிருந்து குடிபெயர்ந்தோம் (நான் அல்லது என் குடும்பம்)",
+          "மற்றவை அல்லது உறுதியாகத் தெரியவில்லை"
+        ],
+        "ml": [
+          "1956-ലെ വിഭജനത്തിന് മുമ്പോ അന്നുമുതലോ ഞങ്ങളുടെ കുടുംബം ഇവിടെ താമസിക്കുന്നു",
+          "1956-ന് ശേഷം കേരളത്തിൽ നിന്ന് കുടിയേറി (ഞാൻ അല്ലെങ്കിൽ എന്റെ കുടുംബം)",
+          "മറ്റുള്ളവ അല്ലെങ്കിൽ ഉറപ്പില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q12",
+      "section": "A",
+      "type": "radio",
+      "required": true,
+      "conditional": null,
+      "en": "Are you a government employee?",
+      "ta": "நீங்கள் அரசு ஊழியரா?",
+      "ml": "നിങ്ങൾ സർക്കാർ ജീവനക്കാരനാണോ?",
+      "options": {
+        "en": [
+          "Yes, Tamil Nadu Government",
+          "Yes, Central Government",
+          "Yes, Kerala Government",
+          "Retired government employee",
+          "No"
+        ],
+        "ta": [
+          "ஆம், தமிழ்நாடு அரசு",
+          "ஆம், மத்திய அரசு",
+          "ஆம், கேரள அரசு",
+          "ஓய்வுபெற்ற அரசு ஊழியர்",
+          "இல்லை"
+        ],
+        "ml": [
+          "അതെ, തമിഴ്നാട് സർക്കാർ",
+          "അതെ, കേന്ദ്ര സർക്കാർ",
+          "അതെ, കേരള സർക്കാർ",
+          "വിരമിച്ച സർക്കാർ ജീവനക്കാരൻ",
+          "അല്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q13",
+      "section": "A",
+      "type": "select_other",
+      "required": true,
+      "conditional": null,
+      "en": "What is your main occupation?",
+      "ta": "உங்கள் முக்கியத் தொழில் அல்லது வேலை என்ன?",
+      "ml": "നിങ്ങളുടെ പ്രധാന തൊഴിൽ എന്താണ്?",
+      "options": {
+        "en": [
+          "Business or self-employed",
+          "Daily wage labour (coolie)",
+          "Construction work (mason, painter, carpenter)",
+          "Electrician, plumber or technician",
+          "Driver (auto, taxi, lorry, bus)",
+          "Farming",
+          "Fishing",
+          "Private company employee",
+          "Professional (doctor, lawyer, engineer, teacher)",
+          "Homemaker",
+          "Student",
+          "Retired",
+          "Unemployed",
+          "Working abroad",
+          "Other (please specify)"
+        ],
+        "ta": [
+          "வியாபாரம் அல்லது சுயதொழில்",
+          "தினக்கூலி",
+          "கட்டுமான வேலை (கொத்தனார், பெயிண்டர், தச்சர்)",
+          "எலக்ட்ரீஷியன், பிளம்பர் அல்லது தொழில்நுட்பப் பணியாளர்",
+          "ஓட்டுநர் (ஆட்டோ, டாக்ஸி, லாரி, பேருந்து)",
+          "விவசாயம்",
+          "மீன்பிடித் தொழில்",
+          "தனியார் நிறுவன ஊழியர்",
+          "தொழில்முறைப் பணி (மருத்துவர், வழக்கறிஞர், பொறியாளர், ஆசிரியர்)",
+          "இல்லத்தரசி",
+          "மாணவர்",
+          "ஓய்வுபெற்றவர்",
+          "வேலையில்லை",
+          "வெளிநாட்டில் பணிபுரிகிறேன்",
+          "மற்றவை (குறிப்பிடவும்)"
+        ],
+        "ml": [
+          "കച്ചവടം അല്ലെങ്കിൽ സ്വയംതൊഴിൽ",
+          "ദിവസക്കൂലി തൊഴിലാളി",
+          "നിർമ്മാണ ജോലി (മേസൺ, പെയിന്റർ, ആശാരി)",
+          "ഇലക്ട്രീഷ്യൻ, പ്ലംബർ അല്ലെങ്കിൽ ടെക്നീഷ്യൻ",
+          "ഡ്രൈവർ (ഓട്ടോ, ടാക്സി, ലോറി, ബസ്)",
+          "കൃഷി",
+          "മത്സ്യബന്ധനം",
+          "സ്വകാര്യ സ്ഥാപനത്തിലെ ജീവനക്കാരൻ",
+          "പ്രൊഫഷണൽ (ഡോക്ടർ, അഭിഭാഷകൻ, എൻജിനീയർ, അധ്യാപകൻ)",
+          "വീട്ടമ്മ",
+          "വിദ്യാർത്ഥി",
+          "വിരമിച്ചയാൾ",
+          "തൊഴിൽരഹിതൻ",
+          "വിദേശത്ത് ജോലി ചെയ്യുന്നു",
+          "മറ്റുള്ളവ (വ്യക്തമാക്കുക)"
+        ]
+      }
+    },
+    {
+      "id": "Q14",
+      "section": "A",
+      "type": "checkbox",
+      "required": false,
+      "conditional": null,
+      "en": "Have you or your family availed any government welfare scheme?",
+      "ta": "நீங்கள் அல்லது உங்கள் குடும்பம் ஏதேனும் அரசு நலத்திட்டப் பலன் பெற்றுள்ளீர்களா?",
+      "ml": "നിങ്ങളോ കുടുംബമോ ഏതെങ്കിലും സർക്കാർ ക്ഷേമ പദ്ധതിയുടെ ആനുകൂല്യം നേടിയിട്ടുണ്ടോ?",
+      "options": {
+        "en": [
+          "Ration (PDS) benefits",
+          "Women's monthly assistance",
+          "Scholarship or fee concession",
+          "Government housing scheme",
+          "Pension (old age, widow, disability)",
+          "Health insurance scheme",
+          "Other",
+          "None",
+          "Prefer not to say"
+        ],
+        "ta": [
+          "ரேஷன் (பொது விநியோகம்) பலன்கள்",
+          "மகளிர் மாதாந்திர உதவித்தொகை",
+          "கல்வி உதவித்தொகை அல்லது கட்டணச் சலுகை",
+          "அரசு வீட்டுவசதித் திட்டம்",
+          "ஓய்வூதியம் (முதியோர், விதவை, மாற்றுத்திறனாளி)",
+          "மருத்துவக் காப்பீட்டுத் திட்டம்",
+          "மற்றவை",
+          "எதுவும் இல்லை",
+          "சொல்ல விரும்பவில்லை"
+        ],
+        "ml": [
+          "റേഷൻ (പൊതുവിതരണ) ആനുകൂല്യങ്ങൾ",
+          "സ്ത്രീകൾക്കുള്ള പ്രതിമാസ സഹായം",
+          "സ്കോളർഷിപ്പ് അല്ലെങ്കിൽ ഫീസ് ഇളവ്",
+          "സർക്കാർ ഭവന പദ്ധതി",
+          "പെൻഷൻ (വാർദ്ധക്യ, വിധവ, ഭിന്നശേഷി)",
+          "ആരോഗ്യ ഇൻഷുറൻസ് പദ്ധതി",
+          "മറ്റുള്ളവ",
+          "ഒന്നുമില്ല",
+          "പറയാൻ താൽപ്പര്യമില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q15",
+      "section": "A",
+      "type": "select",
+      "required": true,
+      "conditional": null,
+      "en": "Which type of family (ration) card do you have?",
+      "ta": "உங்கள் குடும்ப (ரேஷன்) அட்டை எந்த வகை?",
+      "ml": "നിങ്ങളുടെ കുടുംബ (റേഷൻ) കാർഡ് ഏത് തരമാണ്?",
+      "options": {
+        "en": [
+          "PHH (Priority household)",
+          "PHH-AAY (Antyodaya Anna Yojana)",
+          "NPHH (Non-priority, rice)",
+          "NPHH-S (Sugar card)",
+          "NPHH-NC (No commodity card)",
+          "No card or don't know"
+        ],
+        "ta": [
+          "PHH (முன்னுரிமை குடும்ப அட்டை)",
+          "PHH-AAY (அந்தியோதயா அன்ன யோஜனா)",
+          "NPHH (முன்னுரிமையற்ற, அரிசி)",
+          "NPHH-S (சர்க்கரை அட்டை)",
+          "NPHH-NC (பொருளற்ற அட்டை)",
+          "அட்டை இல்லை அல்லது தெரியாது"
+        ],
+        "ml": [
+          "PHH (മുൻഗണനാ കാർഡ്)",
+          "PHH-AAY (അന്ത്യോദയ അന്ന യോജന)",
+          "NPHH (മുൻഗണനേതര, അരി)",
+          "NPHH-S (പഞ്ചസാര കാർഡ്)",
+          "NPHH-NC (സാധനങ്ങളില്ലാത്ത കാർഡ്)",
+          "കാർഡ് ഇല്ല അല്ലെങ്കിൽ അറിയില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q16",
+      "section": "B",
+      "type": "radio",
+      "required": true,
+      "conditional": null,
+      "en": "How much do you know about the request to include the Nair community of Kanyakumari district in the OBC list?",
+      "ta": "கன்னியாகுமரி மாவட்ட நாயர் சமுதாயத்தை OBC பட்டியலில் சேர்க்கும் கோரிக்கை பற்றி உங்களுக்கு எவ்வளவு தெரியும்?",
+      "ml": "കന്യാകുമാരി ജില്ലയിലെ നായർ സമുദായത്തെ ഒബിസി പട്ടികയിൽ ഉൾപ്പെടുത്തണമെന്ന ആവശ്യത്തെക്കുറിച്ച് നിങ്ങൾക്ക് എത്രത്തോളം അറിയാം?",
+      "options": {
+        "en": [
+          "I know it well",
+          "I know a little",
+          "I have only heard about it",
+          "I did not know about it"
+        ],
+        "ta": [
+          "நன்கு தெரியும்",
+          "ஓரளவு தெரியும்",
+          "கேள்விப்பட்டிருக்கிறேன்",
+          "தெரியாது"
+        ],
+        "ml": [
+          "നന്നായി അറിയാം",
+          "കുറച്ച് അറിയാം",
+          "കേട്ടിട്ടുണ്ട്",
+          "അറിയില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q17",
+      "section": "B",
+      "type": "radio",
+      "required": true,
+      "conditional": null,
+      "en": "Do you support the request to change the community status from General to OBC?",
+      "ta": "சமுதாய நிலையைப் பொதுப்பிரிவிலிருந்து OBC-க்கு மாற்றும் கோரிக்கையை நீங்கள் ஆதரிக்கிறீர்களா?",
+      "ml": "സമുദായ പദവി ജനറലിൽ നിന്ന് ഒബിസിയിലേക്ക് മാറ്റണമെന്ന ആവശ്യത്തെ നിങ്ങൾ പിന്തുണയ്ക്കുന്നുണ്ടോ?",
+      "options": {
+        "en": [
+          "Strongly support",
+          "Somewhat support",
+          "Neutral",
+          "Somewhat oppose",
+          "Strongly oppose",
+          "Not sure"
+        ],
+        "ta": [
+          "முழுமையாக ஆதரிக்கிறேன்",
+          "ஓரளவு ஆதரிக்கிறேன்",
+          "நடுநிலை",
+          "ஓரளவு எதிர்க்கிறேன்",
+          "முழுமையாக எதிர்க்கிறேன்",
+          "உறுதியாகத் தெரியவில்லை"
+        ],
+        "ml": [
+          "ശക്തമായി പിന്തുണയ്ക്കുന്നു",
+          "ഭാഗികമായി പിന്തുണയ്ക്കുന്നു",
+          "നിഷ്പക്ഷം",
+          "ഭാഗികമായി എതിർക്കുന്നു",
+          "ശക്തമായി എതിർക്കുന്നു",
+          "ഉറപ്പില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q18",
+      "section": "B",
+      "type": "checkbox",
+      "required": true,
+      "conditional": null,
+      "en": "Which of these statements do you agree with?",
+      "ta": "பின்வரும் கருத்துகளில் எவற்றுடன் நீங்கள் உடன்படுகிறீர்கள்?",
+      "ml": "താഴെ പറയുന്നവയിൽ ഏതൊക്കെ പ്രസ്താവനകളോട് നിങ്ങൾ യോജിക്കുന്നു?",
+      "options": {
+        "en": [
+          "The community in this district faces educational and economic difficulties that justify OBC status.",
+          "OBC status would improve access to education and jobs for the community.",
+          "The community is already socially and economically advanced, so OBC status is not needed.",
+          "Adding the community could reduce the share available to existing OBC groups.",
+          "Reservation should be based on income and need rather than community.",
+          "The decision should be based on proper data and a survey by the Backward Classes Commission.",
+          "None of the above"
+        ],
+        "ta": [
+          "இந்த மாவட்டத்தில் சமுதாயம் கல்வி, பொருளாதாரச் சிரமங்களை எதிர்கொள்கிறது; எனவே OBC அந்தஸ்து நியாயமானது.",
+          "OBC அந்தஸ்து கல்வி, வேலை வாய்ப்புகளை அதிகரிக்கும்.",
+          "சமுதாயம் ஏற்கனவே சமூக, பொருளாதார ரீதியாக முன்னேறியுள்ளது; OBC தேவையில்லை.",
+          "இந்தச் சமுதாயத்தைச் சேர்ப்பது ஏற்கனவே உள்ள OBC பிரிவினரின் பங்கைக் குறைக்கலாம்.",
+          "இடஒதுக்கீடு சமுதாயத்தை அல்லாமல் வருமானம், தேவையின் அடிப்படையில் இருக்க வேண்டும்.",
+          "பிற்படுத்தப்பட்டோர் ஆணையத்தின் தரவு, ஆய்வின் அடிப்படையில் முடிவு எடுக்கப்பட வேண்டும்.",
+          "மேற்கண்ட எதுவும் இல்லை"
+        ],
+        "ml": [
+          "ഈ ജില്ലയിലെ സമുദായം വിദ്യാഭ്യാസ-സാമ്പത്തിക ബുദ്ധിമുട്ടുകൾ നേരിടുന്നു; അതിനാൽ ഒബിസി പദവി ന്യായമാണ്.",
+          "ഒബിസി പദവി വിദ്യാഭ്യാസ-തൊഴിൽ അവസരങ്ങൾ വർധിപ്പിക്കും.",
+          "സമുദായം ഇതിനകം സാമൂഹികമായും സാമ്പത്തികമായും മുന്നാക്കമാണ്; ഒബിസി ആവശ്യമില്ല.",
+          "ഈ സമുദായത്തെ ചേർക്കുന്നത് നിലവിലെ ഒബിസി വിഭാഗങ്ങളുടെ വിഹിതം കുറയ്ക്കാം.",
+          "സംവരണം സമുദായത്തിനു പകരം വരുമാനത്തിന്റെയും ആവശ്യത്തിന്റെയും അടിസ്ഥാനത്തിലാകണം.",
+          "പിന്നാക്ക വിഭാഗ കമ്മീഷന്റെ ഡാറ്റയുടെയും സർവേയുടെയും അടിസ്ഥാനത്തിലാകണം തീരുമാനം.",
+          "മുകളിൽ പറഞ്ഞവയൊന്നുമില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q19",
+      "section": "C",
+      "type": "radio",
+      "required": true,
+      "conditional": null,
+      "en": "Should the Nairs of Kanyakumari district be treated as a separate community from the Nairs of Kerala for community certificates and reservation?",
+      "ta": "சமுதாயச் சான்றிதழ், இடஒதுக்கீடு ஆகியவற்றுக்காக கன்னியாகுமரி மாவட்ட நாயர்களைக் கேரள நாயர்களிடமிருந்து தனி சமுதாயமாகக் கருத வேண்டுமா?",
+      "ml": "കമ്മ്യൂണിറ്റി സർട്ടിഫിക്കറ്റിനും സംവരണത്തിനും കന്യാകുമാരി ജില്ലയിലെ നായർമാരെ കേരളത്തിലെ നായർമാരിൽ നിന്ന് വേറിട്ട സമുദായമായി കണക്കാക്കണമോ?",
+      "options": {
+        "en": [
+          "Yes, they should be treated separately, based on the state they live in",
+          "No, they are the same community regardless of state",
+          "Not sure"
+        ],
+        "ta": [
+          "ஆம், வசிக்கும் மாநிலத்தின் அடிப்படையில் தனியாகக் கருத வேண்டும்",
+          "இல்லை, மாநிலம் எதுவாயினும் ஒரே சமுதாயம்",
+          "உறுதியாகத் தெரியவில்லை"
+        ],
+        "ml": [
+          "അതെ, താമസിക്കുന്ന സംസ്ഥാനത്തിന്റെ അടിസ്ഥാനത്തിൽ വേറിട്ട് കണക്കാക്കണം",
+          "അല്ല, സംസ്ഥാനം ഏതായാലും ഒരേ സമുദായമാണ്",
+          "ഉറപ്പില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q20",
+      "section": "C",
+      "type": "checkbox",
+      "required": false,
+      "conditional": {
+        "question": "Q19",
+        "equals": {
+          "en": "Yes, they should be treated separately, based on the state they live in",
+          "ta": "ஆம், வசிக்கும் மாநிலத்தின் அடிப்படையில் தனியாகக் கருத வேண்டும்",
+          "ml": "അതെ, താമസിക്കുന്ന സംസ്ഥാനത്തിന്റെ അടിസ്ഥാനത്തിൽ വേറിട്ട് കണക്കാക്കണം"
+        }
+      },
+      "en": "If you answered \"Yes\", what is the main reason?",
+      "ta": "\"ஆம்\" எனில், முக்கியக் காரணம் என்ன?",
+      "ml": "\"അതെ\" എന്നാണ് ഉത്തരമെങ്കിൽ, പ്രധാന കാരണം എന്താണ്?",
+      "options": {
+        "en": [
+          "They live in Tamil Nadu and are covered by Tamil Nadu's lists and laws",
+          "Their social and economic conditions differ from Nairs in Kerala",
+          "The district has been part of Tamil Nadu since 1956, with its own history and local life",
+          "Other"
+        ],
+        "ta": [
+          "அவர்கள் தமிழ்நாட்டில் வசிக்கின்றனர்; தமிழ்நாட்டின் பட்டியல்கள், சட்டங்கள் பொருந்தும்",
+          "அவர்களின் சமூக, பொருளாதார நிலை கேரள நாயர்களிலிருந்து வேறுபடுகிறது",
+          "1956 முதல் இம்மாவட்டம் தமிழ்நாட்டின் பகுதி; தனி வரலாறும் வாழ்க்கை முறையும் உண்டு",
+          "மற்றவை"
+        ],
+        "ml": [
+          "അവർ തമിഴ്നാട്ടിൽ താമസിക്കുന്നു; തമിഴ്നാടിന്റെ പട്ടികകളും നിയമങ്ങളും ബാധകമാണ്",
+          "അവരുടെ സാമൂഹിക-സാമ്പത്തിക സ്ഥിതി കേരളത്തിലെ നായർമാരിൽ നിന്ന് വ്യത്യസ്തമാണ്",
+          "1956 മുതൽ ഈ ജില്ല തമിഴ്നാടിന്റെ ഭാഗമാണ്; സ്വന്തം ചരിത്രവും ജീവിതരീതിയും ഉണ്ട്",
+          "മറ്റുള്ളവ"
+        ]
+      }
+    },
+    {
+      "id": "Q21",
+      "section": "C",
+      "type": "radio",
+      "required": true,
+      "conditional": null,
+      "en": "How would this change affect relations between communities in the district?",
+      "ta": "இந்த மாற்றம் மாவட்டத்தில் சமுதாயங்களுக்கிடையேயான உறவை எவ்வாறு பாதிக்கும்?",
+      "ml": "ഈ മാറ്റം ജില്ലയിലെ സമുദായങ്ങൾ തമ്മിലുള്ള ബന്ധത്തെ എങ്ങനെ ബാധിക്കും?",
+      "options": {
+        "en": [
+          "Positive effect",
+          "No effect",
+          "Negative effect",
+          "Not sure"
+        ],
+        "ta": [
+          "நல்ல விளைவு",
+          "விளைவு இல்லை",
+          "எதிர்மறை விளைவு",
+          "உறுதியாகத் தெரியவில்லை"
+        ],
+        "ml": [
+          "നല്ല ഫലം",
+          "ഫലമില്ല",
+          "ദോഷഫലം",
+          "ഉറപ്പില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q22",
+      "section": "C",
+      "type": "radio",
+      "required": true,
+      "conditional": null,
+      "en": "Who should make the final decision?",
+      "ta": "இறுதி முடிவை யார் எடுக்க வேண்டும்?",
+      "ml": "അന്തിമ തീരുമാനം ആരാണ് എടുക്കേണ്ടത്?",
+      "options": {
+        "en": [
+          "Tamil Nadu Government on the recommendation of the Backward Classes Commission",
+          "Courts",
+          "Community organisations after wider public consultation",
+          "Not sure"
+        ],
+        "ta": [
+          "பிற்படுத்தப்பட்டோர் ஆணையத்தின் பரிந்துரையில் தமிழ்நாடு அரசு",
+          "நீதிமன்றங்கள்",
+          "பொது ஆலோசனைக்குப் பிறகு சமுதாய அமைப்புகள்",
+          "உறுதியாகத் தெரியவில்லை"
+        ],
+        "ml": [
+          "പിന്നാക്ക വിഭാഗ കമ്മീഷന്റെ ശുപാർശയിൽ തമിഴ്നാട് സർക്കാർ",
+          "കോടതികൾ",
+          "പൊതു കൂടിയാലോചനയ്ക്ക് ശേഷം സമുദായ സംഘടനകൾ",
+          "ഉറപ്പില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q23",
+      "section": "C",
+      "type": "radio",
+      "required": true,
+      "conditional": null,
+      "en": "Do you want a separate Nair Service Society (NSS) body for the Nairs of Kanyakumari district?",
+      "ta": "கன்னியாகுமரி மாவட்ட நாயர்களுக்காகத் தனி நாயர் சர்வீஸ் சொசைட்டி (NSS) அமைப்பு வேண்டுமா?",
+      "ml": "കന്യാകുമാരി ജില്ലയിലെ നായർമാർക്കായി ഒരു പ്രത്യേക നായർ സർവീസ് സൊസൈറ്റി (NSS) വേണമോ?",
+      "options": {
+        "en": [
+          "Yes, a separate body",
+          "No, continue with the existing NSS",
+          "Not sure"
+        ],
+        "ta": [
+          "ஆம், தனி அமைப்பு வேண்டும்",
+          "இல்லை, தற்போதுள்ள NSS தொடர வேண்டும்",
+          "உறுதியாகத் தெரியவில்லை"
+        ],
+        "ml": [
+          "അതെ, പ്രത്യേക സംഘടന വേണം",
+          "വേണ്ട, നിലവിലെ NSS തുടരണം",
+          "ഉറപ്പില്ല"
+        ]
+      }
+    },
+    {
+      "id": "Q24",
+      "section": "C",
+      "type": "textarea",
+      "required": false,
+      "conditional": null,
+      "en": "Any other comments, suggestions or requests?",
+      "ta": "வேறு கருத்துகள், பரிந்துரைகள் அல்லது கோரிக்கைகள்?",
+      "ml": "മറ്റ് അഭിപ്രായങ്ങളോ നിർദ്ദേശങ്ങളോ അഭ്യർത്ഥനകളോ?",
+      "options": {
+        "en": [],
+        "ta": [],
+        "ml": []
+      }
+    }
+  ],
+  "intro": {
+    "en": "This survey aims to understand public opinions regarding the status of the Nair community in Kanyakumari district. Your participation is voluntary. Please share your opinions honestly.",
+    "ta": "இந்தக் கருத்துக்கணிப்பு கன்னியாகுமரி மாவட்டத்தில் உள்ள நாயர் சமுதாயத்தின் நிலை குறித்த பொதுமக்களின் கருத்துகளைப் புரிந்துகொள்வதை நோக்கமாகக் கொண்டுள்ளது. உங்கள் பங்கேற்பு தன்னார்வமானது. உங்கள் கருத்துகளை நேர்மையாகப் பகிரவும்.",
+    "ml": "കന്യാകുമാരി ജില്ലയിലെ നായർ സമുദായത്തിന്റെ പദവിയെക്കുറിച്ചുള്ള പൊതുജനാഭിപ്രായം മനസ്സിലാക്കുകയാണ് ഈ സർവേയുടെ ലക്ഷ്യം. നിങ്ങളുടെ പങ്കാളിത്തം സ്വമേധയാ ഉള്ളതാണ്. നിങ്ങളുടെ അഭിപ്രായങ്ങൾ സത്യസന്ധമായി പങ്കുവെക്കുക."
+  },
+  "privacy": {
+    "en": "This survey collects public opinions regarding the status of the Nair community in Kanyakumari district. Participation is voluntary. You may choose not to participate. Please provide only the information requested in the questions. Providing your name is optional. A mobile number, email address and house address are not required. Your responses will be stored in a private Google Spreadsheet for survey analysis. Individual responses will not be displayed publicly. Only the overall number of valid submissions will be shown on the survey website. You may review and change your answers before submitting. Once submitted, answers cannot be edited; corrections require a new submission. By selecting the consent checkbox, you confirm that you have read this notice and voluntarily agree to participate.",
+    "ta": "இந்தக் கருத்துக்கணிப்பு கன்னியாகுமரி மாவட்டத்தில் உள்ள நாயர் சமுதாயத்தின் நிலை குறித்த பொதுமக்களின் கருத்துகளைச் சேகரிக்கிறது. பங்கேற்பது தன்னார்வமானது. நீங்கள் பங்கேற்காமல் இருக்கலாம். கேள்விகளில் கேட்கப்பட்டுள்ள தகவல்களை மட்டும் வழங்கவும். பெயர் வழங்குவது விருப்பத்திற்குரியது. மொபைல் எண், மின்னஞ்சல் முகவரி மற்றும் வீட்டு முகவரி தேவையில்லை. உங்கள் பதில்கள் கருத்துக்கணிப்பு ஆய்வுக்காகத் தனிப்பட்ட Google Spreadsheet-இல் சேமிக்கப்படும். தனிப்பட்ட பதில்கள் பொதுவில் காட்டப்படமாட்டா. சரிபார்க்கப்பட்ட மொத்த சமர்ப்பிப்புகளின் எண்ணிக்கை மட்டுமே இணையதளத்தில் காட்டப்படும். சமர்ப்பிப்பதற்கு முன் உங்கள் பதில்களைப் பார்த்து மாற்றலாம். சமர்ப்பித்த பிறகு பதில்களைத் திருத்த முடியாது; திருத்தம் செய்ய புதிய பதிலைச் சமர்ப்பிக்க வேண்டும். ஒப்புதல் பெட்டியைத் தேர்வு செய்வதன் மூலம், இந்த அறிவிப்பைப் படித்து தன்னார்வமாகப் பங்கேற்க ஒப்புக்கொள்கிறீர்கள் என்பதை உறுதிப்படுத்துகிறீர்கள்.",
+    "ml": "ഈ സർവേ കന്യാകുമാരി ജില്ലയിലെ നായർ സമുദായത്തിന്റെ പദവിയെക്കുറിച്ചുള്ള പൊതുജനാഭിപ്രായം ശേഖരിക്കുന്നു. പങ്കാളിത്തം സ്വമേധയാ ഉള്ളതാണ്. നിങ്ങൾക്ക് പങ്കെടുക്കാതിരിക്കാം. ചോദ്യങ്ങളിൽ ആവശ്യപ്പെട്ടിരിക്കുന്ന വിവരങ്ങൾ മാത്രം നൽകുക. പേര് നൽകുന്നത് ഐച്ഛികമാണ്. മൊബൈൽ നമ്പർ, ഇമെയിൽ വിലാസം, വീട്ടുവിലാസം എന്നിവ ആവശ്യമില്ല. നിങ്ങളുടെ മറുപടികൾ സർവേ വിശകലനത്തിനായി സ്വകാര്യ Google Spreadsheet-ൽ സൂക്ഷിക്കും. വ്യക്തിഗത മറുപടികൾ പൊതുവിൽ പ്രദർശിപ്പിക്കില്ല. സാധുവായ സമർപ്പണങ്ങളുടെ ആകെ എണ്ണം മാത്രമേ സർവേ വെബ്സൈറ്റിൽ കാണിക്കൂ. സമർപ്പിക്കുന്നതിന് മുമ്പ് നിങ്ങളുടെ മറുപടികൾ പരിശോധിച്ച് മാറ്റാം. സമർപ്പിച്ചതിന് ശേഷം മറുപടികൾ തിരുത്താനാവില്ല; തിരുത്തലുകൾക്കായി പുതിയ മറുപടി സമർപ്പിക്കണം. സമ്മത ചെക്ക്ബോക്സ് തിരഞ്ഞെടുക്കുന്നതിലൂടെ, ഈ അറിയിപ്പ് വായിച്ചെന്നും സ്വമേധയാ പങ്കെടുക്കാൻ സമ്മതിക്കുന്നുവെന്നും നിങ്ങൾ സ്ഥിരീകരിക്കുന്നു."
+  },
+  "titles": {
+    "en": "Nair Community Status in Kanyakumari District",
+    "ta": "கன்னியாகுமரி மாவட்ட நாயர் சமுதாய நிலை",
+    "ml": "കന്യാകുമാരി ജില്ലയിലെ നായർ സമുദായ പദവി"
+  }
+}
